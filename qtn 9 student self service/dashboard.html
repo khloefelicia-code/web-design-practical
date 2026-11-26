@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ISBAT Student Dashboard</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="portal.css">
+
+    <!-- Internal CSS: Quick Links Grid -->
+    <style>
+
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .quick-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            text-decoration: none;
+            color: #1A1A2E;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .quick-card:hover {
+            background-color: #E8E8F5;
+            transform: translateY(-3px);
+        }
+
+        .quick-card span {
+            display: block;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 600px) {
+            .quick-links {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            ISBAT
+            <span>UNIVERSITY</span>
+        </div>
+
+        <div class="student-info">
+            <div class="student-avatar">AM</div>
+            <h3>Alex Morgan</h3>
+            <p>Student</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="active-link">
+                🏠 Dashboard
+            </a>
+
+            <a href="courses.html">
+                📚 My Courses
+            </a>
+
+            <a href="fees.html">
+                💳 Fee Statement
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <h2>Student Dashboard</h2>
+            <p>ISBAT University | Student Portal</p>
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div>
+                <h1>Welcome, Alex Morgan</h1>
+
+                <p>Here is your academic overview.</p>
+
+                <p>Today's Date: 25 November 2026</p>
+            </div>
+
+            <!-- Inline CSS: Active Badge -->
+            <span style="background-color:#EAF3DE;
+                         color:#27500A;
+                         padding:8px 18px;
+                         border-radius:20px;
+                         font-weight:bold;">
+                Active
+            </span>
+
+        </section>
+
+
+        <!-- Summary Cards -->
+        <section class="metrics">
+
+            <div class="metric-card">
+                <h3>Current GPA</h3>
+                <h1>3.65</h1>
+                <p>Academic Performance</p>
+            </div>
+
+            <div class="metric-card">
+                <h3>Credit Hours</h3>
+                <h1>18</h1>
+                <p>Current Semester</p>
+            </div>
+
+            <div class="metric-card">
+                <h3>Outstanding Fee Balance</h3>
+                <h1>UGX 450,000</h1>
+                <p>Remaining Balance</p>
+            </div>
+
+        </section>
+
+
+        <!-- Quick Links -->
+        <section class="quick-section">
+
+            <h2>Quick Links</h2>
+
+            <div class="quick-links">
+
+                <a href="dashboard.html" class="quick-card">
+                    <span>🏠</span>
+                    Dashboard
+                </a>
+
+                <a href="courses.html" class="quick-card">
+                    <span>📚</span>
+                    My Courses
+                </a>
+
+                <a href="fees.html" class="quick-card">
+                    <span>💳</span>
+                    Fee Statement
+                </a>
+
+                <a href="#" class="quick-card">
+                    <span>👤</span>
+                    Update Profile
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer>
+            &copy; 2026 ISBAT University Student Portal.
+        </footer>
+
+    </main>
+
+</body>
+</html>

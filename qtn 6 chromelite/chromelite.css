@@ -1,0 +1,235 @@
+
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GENERAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F4F4;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #003153;
+    padding: 20px 30px;
+    text-align: center;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: #003153;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 20px;
+    font-size: 17px;
+}
+
+.navbar a:hover {
+    color: #FF6600;
+}
+
+/* MAIN CONTENT */
+main {
+    padding: 40px 30px;
+}
+
+/* COMPANY PROFILE SECTION */
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile h1 {
+    color: #003153;
+    margin-bottom: 15px;
+    font-size: 32px;
+}
+
+.profile p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* WHY CHOOSE US SECTION */
+.why-choose {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.why-choose h2 {
+    color: #003153;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* PRODUCT CARDS */
+.product-container {
+    text-align: center;
+}
+
+.product-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 210px;
+    background-color: #FFFFFF;
+    margin: 1%;
+    padding: 25px;
+    border-top: 5px solid #FF6600;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.product-card h3 {
+    color: #003153;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.product-card p {
+    font-size: 15px;
+}
+
+/* PRICING PAGE HEADING */
+.pricing-heading {
+    text-align: center;
+    color: #003153;
+    margin-bottom: 25px;
+}
+
+.pricing-heading h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.pricing-heading p {
+    color: #555555;
+}
+
+/* PRICING TABLE CONTAINER */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* PRICING TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+/* TABLE HEADER */
+thead th {
+    background-color: #003153;
+    color: #FFFFFF;
+    padding: 14px 10px;
+    border: 1px solid #CCCCCC;
+    text-align: center;
+}
+
+/* TABLE BODY */
+tbody td {
+    padding: 12px 10px;
+    border: 1px solid #CCCCCC;
+    text-align: center;
+}
+
+/* ALTERNATING ROW COLOURS */
+tbody tr:nth-child(even) {
+    background-color: #F4F4F4;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+/* CATEGORY CELLS */
+.category {
+    color: #003153;
+    font-weight: bold;
+    background-color: #FFF0E5;
+}
+
+/* TABLE FOOTER */
+tfoot td {
+    padding: 13px;
+    border: 1px solid #CCCCCC;
+    font-weight: bold;
+    text-align: right;
+}
+
+tfoot tr:last-child {
+    background-color: #003153;
+    color: #FFFFFF;
+}
+
+tfoot tr:nth-child(2) {
+    background-color: #FFF0E5;
+}
+
+/* FOOTER */
+footer {
+    background-color: #003153;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer h3 {
+    color: #FF6600;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px;
+    }
+
+    .navbar a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .product-card {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .profile h1 {
+        font-size: 25px;
+    }
+
+    .table-container {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 850px;
+    }
+}

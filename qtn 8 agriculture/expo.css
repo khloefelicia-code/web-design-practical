@@ -1,0 +1,382 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+:root {
+    --brown: #4E2D1E;
+    --gold: #D4AF37;
+    --cream: #f8f5f0;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: var(--brown);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h2 {
+    font-size: 22px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+
+/* HOMEPAGE HERO */
+
+.hero {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(30, 15, 5, 0.65);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--brown);
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: var(--brown);
+    color: white;
+}
+
+
+/* OVERVIEW */
+
+.overview {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.overview h2,
+.highlights h2 {
+    color: var(--brown);
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.overview p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+
+/* KEY HIGHLIGHTS */
+
+.highlights {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px 20px;
+    width: 230px;
+    border-radius: 8px;
+    border-bottom: 5px solid #4E2D1E;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: var(--brown);
+    font-size: 17px;
+}
+
+.card h4 {
+    color: var(--gold);
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+
+/* GENERAL PAGE CONTENT */
+
+.page-content {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.page-content h1 {
+    color: var(--brown);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #777;
+}
+
+
+/* PROGRAMME TABLE */
+
+.programme-table,
+.speaker-table,
+.dates-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: white;
+}
+
+.programme-table th,
+.programme-table td,
+.speaker-table th,
+.speaker-table td,
+.dates-table th,
+.dates-table td {
+    border: 1px solid #ccc;
+    padding: 13px;
+    text-align: left;
+}
+
+.programme-table th {
+    background-color: var(--brown);
+    color: white;
+    text-align: center;
+}
+
+.programme-table tr:first-child th,
+.programme-table tr:nth-child(8) th,
+.programme-table tr:nth-child(15) th {
+    background-color: var(--gold);
+    color: var(--brown);
+    font-size: 18px;
+}
+
+
+/* SPEAKER CARDS */
+
+.speakers-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.speaker-card {
+    width: 45%;
+    min-width: 280px;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.speaker-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.speaker-card h3 {
+    color: var(--brown);
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.speaker-card h4 {
+    color: #9b7422;
+    margin: 5px 0;
+}
+
+.speaker-card p {
+    margin: 8px 0;
+}
+
+
+/* ADDITIONAL SPEAKERS TABLE */
+
+.additional-speakers {
+    margin-top: 50px;
+}
+
+.additional-speakers h2,
+.call-papers h2 {
+    color: var(--brown);
+    margin-bottom: 20px;
+}
+
+.speaker-table th,
+.dates-table th {
+    background-color: var(--brown);
+    color: white;
+}
+
+.speaker-table tr:nth-child(even),
+.dates-table tr:nth-child(even) {
+    background-color: #eee3d5;
+}
+
+.speaker-table tr:nth-child(odd),
+.dates-table tr:nth-child(odd) {
+    background-color: white;
+}
+
+
+/* CALL FOR PAPERS */
+
+.call-papers {
+    margin-top: 50px;
+    padding: 30px;
+    background-color: white;
+    border-left: 5px solid var(--gold);
+    border-radius: 5px;
+}
+
+.call-papers p {
+    margin-bottom: 15px;
+}
+
+.call-papers h3 {
+    color: var(--brown);
+    margin-top: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    .speaker-card {
+        width: 100%;
+    }
+
+    .programme-table,
+    .speaker-table,
+    .dates-table {
+        font-size: 12px;
+    }
+
+    .programme-table th,
+    .programme-table td,
+    .speaker-table th,
+    .speaker-table td,
+    .dates-table th,
+    .dates-table td {
+        padding: 7px;
+    }
+
+    .overview {
+        padding: 30px 5%;
+    }
+}

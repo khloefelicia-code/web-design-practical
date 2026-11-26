@@ -1,0 +1,348 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F5F9;
+    color: #333;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: #1A1A2E;
+    color: white;
+    padding: 20px 15px;
+    z-index: 10;
+    overflow-y: auto;
+}
+
+
+/* UNIVERSITY LOGO */
+
+.logo {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    border-bottom: 1px solid #44445A;
+    padding-bottom: 20px;
+}
+
+.logo span {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #A5A5C2;
+}
+
+
+/* STUDENT INFORMATION */
+
+.student-info {
+    text-align: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #44445A;
+}
+
+.student-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: #5B5B91;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 auto 12px;
+}
+
+.student-info h3 {
+    font-size: 15px;
+}
+
+.student-info p {
+    color: #AAAAC0;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+
+/* SIDEBAR NAVIGATION */
+
+.sidebar-nav {
+    margin-top: 25px;
+}
+
+.sidebar-nav a {
+    display: block;
+    padding: 13px 10px;
+    margin-bottom: 8px;
+    color: #D5D5E5;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav .active-link {
+    background-color: #363653;
+    color: white;
+}
+
+
+/* MAIN CONTENT */
+
+.main-content {
+    margin-left: 200px;
+    padding: 25px 35px;
+    min-height: 100vh;
+}
+
+
+/* TOP HEADER */
+
+.top-header {
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #E1E1E8;
+}
+
+.top-header h2 {
+    color: #1A1A2E;
+    font-size: 24px;
+}
+
+.top-header p {
+    color: #777;
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border: 1px solid #ddd;
+}
+
+.welcome-section h1 {
+    color: #1A1A2E;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.welcome-section p {
+    color: #777;
+    margin-bottom: 5px;
+}
+
+
+/* METRIC CARDS */
+
+.metrics {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.metric-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.metric-card h3 {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.metric-card h1 {
+    color: #292950;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.metric-card p {
+    font-size: 13px;
+    color: #888;
+}
+
+
+/* QUICK LINKS SECTION */
+
+.quick-section h2 {
+    color: #1A1A2E;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+
+/* GENERAL CONTENT SECTIONS */
+
+.content-section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.content-section h2 {
+    color: #1A1A2E;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+
+/* TABLE CONTAINER */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* GENERAL TABLE STYLING */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    min-width: 750px;
+}
+
+.data-table th {
+    background-color: #1A1A2E;
+    color: white;
+    padding: 13px 10px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.data-table td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.data-table tr:hover td {
+    background-color: #F2F2F8;
+}
+
+
+/* TIMETABLE */
+
+.timetable {
+    min-width: 1050px;
+}
+
+.timetable th,
+.timetable td {
+    text-align: center;
+    padding: 15px 8px;
+}
+
+.timetable th:first-child {
+    min-width: 100px;
+}
+
+
+/* TIMETABLE LEGEND */
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.legend-item {
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    border-top: 1px solid #ddd;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar-nav a {
+        margin-bottom: 0;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .metrics {
+        flex-direction: column;
+    }
+
+}

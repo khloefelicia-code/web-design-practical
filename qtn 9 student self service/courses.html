@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Courses - ISBAT University</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="portal.css">
+
+    <!-- Internal CSS: Timetable Colours -->
+    <style>
+
+        .webtech {
+            background-color: #DCEBFA;
+            color: #174A7E;
+        }
+
+        .cprog {
+            background-color: #FCE4D6;
+            color: #8A3510;
+        }
+
+        .networking {
+            background-color: #E2F0D9;
+            color: #27500A;
+        }
+
+        .database {
+            background-color: #EADCF8;
+            color: #572B83;
+        }
+
+        .timetable td {
+            text-align: center;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .free-slot {
+            background-color: #F5F5F5;
+            color: #999;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            ISBAT
+            <span>UNIVERSITY</span>
+        </div>
+
+        <div class="student-info">
+            <div class="student-avatar">AM</div>
+            <h3>Alex Morgan</h3>
+            <p>Student</p>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+                🏠 Dashboard
+            </a>
+
+            <a href="courses.html" class="active-link">
+                📚 My Courses
+            </a>
+
+            <a href="fees.html">
+                💳 Fee Statement
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="top-header">
+            <h2>My Courses</h2>
+            <p>Academic Year 2026/2027 | Semester One</p>
+        </header>
+
+
+        <!-- Enrolled Courses -->
+        <section class="content-section">
+
+            <h2>Enrolled Courses</h2>
+
+            <div class="table-container">
+
+                <table class="data-table">
+
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credits</th>
+                        <th>Lecturer</th>
+                        <th>Room</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2101</td>
+                        <td>Web Technologies</td>
+                        <td>3</td>
+                        <td>Mr. James Kato</td>
+                        <td>Lab 02</td>
+                        <td>
+                            <span style="background:#E1F5EE;
+                                         color:#085041;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2102</td>
+                        <td>C Programming</td>
+                        <td>3</td>
+                        <td>Ms. Sarah Namusoke</td>
+                        <td>Lab 01</td>
+                        <td>
+                            <span style="background:#E1F5EE;
+                                         color:#085041;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2103</td>
+                        <td>Data Communication and Networking</td>
+                        <td>3</td>
+                        <td>Mr. Peter Okello</td>
+                        <td>Room B12</td>
+                        <td>
+                            <span style="background:#E1F5EE;
+                                         color:#085041;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2104</td>
+                        <td>Database Management Systems</td>
+                        <td>3</td>
+                        <td>Dr. Grace Achieng</td>
+                        <td>Lab 03</td>
+                        <td>
+                            <span style="background:#FAEEDA;
+                                         color:#633806;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Pending
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2105</td>
+                        <td>Computer Architecture</td>
+                        <td>3</td>
+                        <td>Mr. David Ssemanda</td>
+                        <td>Room A04</td>
+                        <td>
+                            <span style="background:#E1F5EE;
+                                         color:#085041;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Active
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>BIT 2106</td>
+                        <td>Graphics and Multimedia</td>
+                        <td>3</td>
+                        <td>Ms. Linda Nakibuuka</td>
+                        <td>Lab 04</td>
+                        <td>
+                            <span style="background:#FAEEDA;
+                                         color:#633806;
+                                         padding:6px 12px;
+                                         border-radius:15px;
+                                         font-weight:bold;">
+                                Pending
+                            </span>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Weekly Timetable -->
+        <section class="content-section">
+
+            <h2>Weekly Timetable</h2>
+
+            <p class="section-description">
+                Semester One - Monday to Friday
+            </p>
+
+            <div class="table-container">
+
+                <table class="data-table timetable">
+
+                    <tr>
+                        <th>Day / Time</th>
+                        <th>8–9 AM</th>
+                        <th>9–10 AM</th>
+                        <th>10–11 AM</th>
+                        <th>11–12 PM</th>
+                        <th>12–1 PM</th>
+                        <th>1–2 PM</th>
+                        <th>2–3 PM</th>
+                        <th>3–4 PM</th>
+                        <th>4–5 PM</th>
+                    </tr>
+
+                    <!-- MONDAY -->
+                    <tr>
+                        <th>Monday</th>
+
+                        <td colspan="2" class="webtech">
+                            Web Technologies
+                        </td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td colspan="2" class="cprog">
+                            C Programming
+                        </td>
+
+                        <td class="free-slot">Break</td>
+
+                        <td class="free-slot">Free</td>
+                        <td class="free-slot">Free</td>
+                        <td class="free-slot">Free</td>
+                    </tr>
+
+
+                    <!-- TUESDAY -->
+                    <tr>
+                        <th>Tuesday</th>
+
+                        <td class="free-slot">Free</td>
+
+                        <td colspan="2" class="networking">
+                            Data Communication
+                        </td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Break</td>
+
+                        <td colspan="2" class="database">
+                            Database Systems
+                        </td>
+
+                        <td class="free-slot">Free</td>
+                    </tr>
+
+
+                    <!-- WEDNESDAY -->
+                    <tr>
+                        <th>Wednesday</th>
+
+                        <td colspan="2" class="cprog">
+                            C Programming
+                        </td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Break</td>
+
+                        <td colspan="2" class="webtech">
+                            Web Technologies
+                        </td>
+
+                        <td class="free-slot">Free</td>
+                    </tr>
+
+
+                    <!-- THURSDAY -->
+                    <tr>
+                        <th>Thursday</th>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td colspan="2" class="database">
+                            Database Systems
+                        </td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Break</td>
+
+                        <td colspan="2" class="networking">
+                            Data Communication
+                        </td>
+
+                        <td class="free-slot">Free</td>
+                    </tr>
+
+
+                    <!-- FRIDAY -->
+                    <tr>
+                        <th>Friday</th>
+
+                        <td colspan="2" class="networking">
+                            Data Communication
+                        </td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Free</td>
+
+                        <td class="free-slot">Break</td>
+
+                        <td colspan="2" class="cprog">
+                            C Programming
+                        </td>
+
+                        <td class="free-slot">Free</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+            <!-- Timetable Legend -->
+            <div class="legend">
+
+                <span class="legend-item webtech">
+                    Web Technologies
+                </span>
+
+                <span class="legend-item cprog">
+                    C Programming
+                </span>
+
+                <span class="legend-item networking">
+                    Networking
+                </span>
+
+                <span class="legend-item database">
+                    Database Systems
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            &copy; 2026 ISBAT University Student Portal.
+        </footer>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,236 @@
+
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F6F8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background-color: #003366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+.header img {
+    height: 100px;
+    width: auto;
+}
+
+.header h1 {
+    font-size: 28px;
+}
+
+/* INFORMATION BAR */
+.info-bar {
+    background-color: #FFB81C;
+    color: #003366;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+    color: #003366;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.description {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666666;
+}
+
+/* TAXPAYER TOGGLE BUTTONS */
+.taxpayer-options {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* HIDE DEFAULT RADIO BUTTONS */
+.taxpayer-options input[type="radio"] {
+    display: none;
+}
+
+/* TOGGLE LABELS */
+.taxpayer-options label {
+    flex: 1;
+    text-align: center;
+    padding: 18px;
+    border: 2px solid #003366;
+    border-radius: 6px;
+    color: #003366;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* SELECTED TOGGLE */
+.taxpayer-options input[type="radio"]:checked + label {
+    background-color: #003366;
+    color: white;
+}
+
+/* TOGGLE HOVER */
+.taxpayer-options label:hover {
+    background-color: #FFB81C;
+    color: #003366;
+}
+
+/* FIELDSET */
+fieldset {
+    border: 2px solid #003366;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+/* FIELDSET LEGEND */
+legend {
+    color: #003366;
+    font-weight: bold;
+    font-size: 19px;
+    padding: 0 10px;
+}
+
+/* FORM GROUPS */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* FORM LABELS */
+.form-group > label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #003366;
+}
+
+/* TEXT INPUTS, SELECT AND FILE INPUT */
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group input[type="tel"],
+.form-group input[type="email"],
+.form-group input[type="file"],
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* INPUT FOCUS */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border: 2px solid #003366;
+}
+
+/* GENDER OPTIONS */
+.gender-options {
+    display: flex;
+    gap: 30px;
+    margin-top: 8px;
+}
+
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.gender-options input {
+    accent-color: #003366;
+}
+
+/* BUTTON CONTAINER */
+.button-container {
+    text-align: right;
+    margin-top: 25px;
+}
+
+/* NEXT BUTTON */
+button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 13px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background-color: #FFB81C;
+    color: #003366;
+}
+
+/* FOOTER */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .container {
+        margin: 20px 10px;
+        padding: 18px;
+    }
+
+    .taxpayer-options {
+        flex-direction: column;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+
+    .gender-options {
+        gap: 20px;
+    }
+}

@@ -1,0 +1,298 @@
+
+/* GENERAL PAGE STYLING */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER AND NAVIGATION */
+.site-header {
+    background-color: #002D62;
+    color: white;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.site-header nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-header nav a:hover {
+    color: #C9A63A;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 25, 55, 0.48);
+}
+
+.hero-text {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 90%;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+/* MAIN CONTENT */
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 35px auto;
+}
+
+.section-title {
+    color: #002D62;
+    text-align: center;
+    margin: 35px 0 25px;
+}
+
+/* LOAN PRODUCT CARDS - FLEXBOX */
+.loan-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.loan-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    flex: 1;
+    min-width: 230px;
+    text-align: center;
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.08);
+}
+
+.loan-card h3 {
+    color: #002D62;
+    font-size: 22px;
+}
+
+.interest-rate {
+    color: #9A761A;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.apply-button {
+    display: inline-block;
+    background-color: #002D62;
+    color: #C9A63A;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.apply-button:hover {
+    background-color: #004080;
+}
+
+/* COMPARISON TABLE */
+.table-container {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid #ccc;
+    padding: 13px;
+    text-align: center;
+}
+
+.comparison-table th {
+    background-color: #002D62;
+    color: white;
+}
+
+.comparison-table tr:first-child th {
+    font-size: 19px;
+    padding: 16px;
+}
+
+.comparison-table td:first-child {
+    font-weight: bold;
+    text-align: left;
+}
+
+/* APPLICATION FORM */
+.form-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.form-container fieldset {
+    background-color: white;
+    border: 2px solid #002D62;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form-container legend {
+    color: #002D62;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-container input:not([type="checkbox"]),
+.form-container select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.form-container input:focus,
+.form-container select:focus {
+    outline: none;
+    border-color: #002D62;
+    box-shadow: 0 0 4px rgba(0, 45, 98, 0.3);
+}
+
+/* ELIGIBILITY MESSAGE */
+.eligibility-message {
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* DECLARATION CHECKBOX */
+.declaration {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.declaration input {
+    width: 17px;
+    height: 17px;
+}
+
+.declaration label {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* SUBMIT BUTTON */
+.submit-button {
+    width: 100%;
+    padding: 14px;
+    background-color: #002D62;
+    color: #C9A63A;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #004080;
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: #002D62;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    .site-header nav {
+        justify-content: center;
+    }
+
+    .hero-text h2 {
+        font-size: 27px;
+    }
+
+    .loan-cards {
+        flex-direction: column;
+    }
+
+    .loan-card {
+        width: 100%;
+    }
+}
